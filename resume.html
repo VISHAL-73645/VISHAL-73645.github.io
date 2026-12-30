@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishal Bihani — Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 16mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      color: #141413;
+      background: #ffffff;
+      font-size: 10pt;
+      line-height: 1.42;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #1d4ed8;
+      margin-bottom: 13px;
+    }
+
+    .name {
+      margin: 0 0 3px;
+      font-size: 21pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #0f172a;
+    }
+
+    .role-line {
+      margin: 0 0 7px;
+      font-size: 10pt;
+      font-weight: 600;
+      color: #1d4ed8;
+      letter-spacing: 0.02em;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 12px;
+      font-size: 9pt;
+      color: #334155;
+    }
+
+    .contact-bar a {
+      color: #1e40af;
+      text-decoration: none;
+    }
+
+    .contact-bar a:hover {
+      text-decoration: underline;
+    }
+
+    .sep {
+      color: #94a3b8;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      margin: 0 0 6px;
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .summary {
+      font-size: 9.6pt;
+      color: #1e293b;
+      text-align: justify;
+    }
+
+    /* Education */
+    .edu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 5px;
+    }
+
+    .edu-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-school {
+      font-weight: 700;
+      font-size: 9.8pt;
+      color: #0f172a;
+    }
+
+    .edu-degree {
+      font-style: italic;
+      font-size: 9.3pt;
+      color: #334155;
+    }
+
+    .edu-year {
+      font-size: 9.2pt;
+      font-weight: 600;
+      color: #475569;
+      white-space: nowrap;
+    }
+
+    /* Skills */
+    .skills-list {
+      display: grid;
+      gap: 3px;
+      font-size: 9.5pt;
+    }
+
+    .skills-list strong {
+      color: #0f172a;
+    }
+
+    /* Projects */
+    .project {
+      margin-bottom: 10px;
+    }
+
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .project-title {
+      font-weight: 700;
+      font-size: 10pt;
+      color: #0f172a;
+    }
+
+    .project-stack {
+      font-size: 8.9pt;
+      color: #1d4ed8;
+      font-weight: 600;
+      margin: 1px 0 4px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 16px;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+      font-size: 9.4pt;
+      color: #1e293b;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Certifications */
+    .cert-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 18px;
+      padding-left: 16px;
+      margin: 0;
+    }
+
+    .cert-list li {
+      font-size: 9.2pt;
+    }
+
+    /* Web toolbar (hidden on print/PDF) */
+    .print-toolbar {
+      display: none;
+    }
+
+    @media screen {
+      body {
+        background: #f1f5f9;
+        padding: 28px 16px;
+      }
+      .page {
+        background: #ffffff;
+        padding: 36px 44px;
+        border-radius: 10px;
+        box-shadow: 0 12px 36px -12px rgba(15, 23, 42, 0.16);
+      }
+      .print-toolbar {
+        max-width: 780px;
+        margin: 0 auto 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .toolbar-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 16px;
+        border-radius: 8px;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        color: #0f172a;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .toolbar-btn-primary {
+        background: #1d4ed8;
+        border-color: #1d4ed8;
+        color: #ffffff;
+      }
+    }
+
+    @media print {
+      .print-toolbar {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-toolbar">
+    <a href="index.html" class="toolbar-btn">&larr; Back to Portfolio</a>
+    <div style="display:flex;gap:8px;">
+      <a href="Vishal_Bihani_Resume.pdf" download="Vishal_Bihani_Resume.pdf" class="toolbar-btn toolbar-btn-primary">Download PDF</a>
+      <button type="button" onclick="window.print()" class="toolbar-btn">Print</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header class="header">
+      <h1 class="name">VISHAL BIHANI</h1>
+      <p class="role-line">B.Tech Computer Science Engineering (2023–2027) · Software Engineering &amp; Full Stack</p>
+      <div class="contact-bar">
+        <a href="tel:+919315028305">+91-9315028305</a>
+        <span class="sep">|</span>
+        <a href="mailto:cse.vishalbihani07@gmail.com">cse.vishalbihani07@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://linkedin.com/in/vishalbihani01" target="_blank" rel="noopener noreferrer">linkedin.com/in/vishalbihani01</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/VISHAL-73645" target="_blank" rel="noopener noreferrer">github.com/VISHAL-73645</a>
+      </div>
+    </header>
+
+    <section>
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary">
+        Final-year B.Tech Computer Science student with a strong interest in Software Engineering and Full Stack
+        Development. Possess knowledge of programming, web development, database management, and problem-solving.
+        Experienced in developing academic projects using frontend and backend technologies, with an interest in
+        building scalable and user-friendly applications. Eager to apply technical skills and contribute to
+        real-world software development projects.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="section-title">Education</h2>
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">Greater Noida Institute of Technology (AKTU)</div>
+          <div class="edu-degree">Bachelor of Technology in Computer Science Engineering</div>
+        </div>
+        <div class="edu-year">2023 – 2027</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">Vivekanand School</div>
+          <div class="edu-degree">Class XII</div>
+        </div>
+        <div class="edu-year">2023</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">SESOMU School</div>
+          <div class="edu-degree">Class X</div>
+        </div>
+        <div class="edu-year">2021</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-list">
+        <div><strong>Programming Languages:</strong> Java, JavaScript</div>
+        <div><strong>Frontend:</strong> HTML, CSS, React.js</div>
+        <div><strong>Backend:</strong> Node.js, RESTful APIs</div>
+        <div><strong>Databases:</strong> MySQL</div>
+        <div><strong>Tools:</strong> Git, GitHub, VS Code</div>
+        <div><strong>Core CS:</strong> Data Structures, Algorithms, OOP, DBMS, Operating Systems</div>
+        <div><strong>Project Technologies:</strong> TypeScript, Redux, Express.js, MongoDB, Mongoose, Python, Scikit-learn</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project">
+        <div class="project-head">
+          <span class="project-title">1) Personalized Travel Itinerary Generator</span>
+        </div>
+        <div class="project-stack">Tech Stack: HTML, CSS, JavaScript, TypeScript, React.js, Redux, Node.js, Express.js, MongoDB, Mongoose</div>
+        <ul>
+          <li>Developed a MERN stack web application that generates travel itineraries based on user preferences, budget, and trip duration.</li>
+          <li>Built a responsive interface with React.js and TypeScript, using Redux for state management, to display generated itineraries.</li>
+          <li>Created REST APIs with Node.js and Express.js, using Mongoose to manage MongoDB data.</li>
+          <li>Implemented dynamic filtering and real-time itinerary updates to improve user experience.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <span class="project-title">2) MediPredict – AI-Powered Disease Prediction and Health Recommendation System</span>
+        </div>
+        <div class="project-stack">Tech Stack: Python, Scikit-learn, Machine Learning</div>
+        <ul>
+          <li>Developed an AI-powered healthcare system designed to predict potential diseases based on user-provided health information.</li>
+          <li>Integrated Machine Learning techniques for disease classification and data preprocessing using Python and Scikit-learn.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Certifications &amp; Training</h2>
+      <ul class="cert-list">
+        <li>Certification of C Language from <strong>IIT Kanpur</strong></li>
+        <li>AWS S3 Basics — <strong>Coursera</strong></li>
+        <li>Gen AI Powered Data Analytics Job Simulation — <strong>TATA</strong></li>
+        <li>Certificate of Introduction to Data Science</li>
+        <li>Generative AI Literacy — Powered by <strong>NASSCOM</strong></li>
+        <li>30-Day Data Structures &amp; Algorithms (DSA) Training — <strong>LearnSquare, GNIOT (Grade A)</strong></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

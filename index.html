@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishal Bihani — Software Engineer &amp; Full Stack Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Vishal Bihani, final-year B.Tech Computer Science Engineering student at GNIOT (AKTU). Explore full stack MERN projects, AI/ML work, certifications, GitHub, and resume."
+  />
+  <meta property="og:title" content="Vishal Bihani — Software Engineering &amp; Full Stack Portfolio" />
+  <meta
+    property="og:description"
+    content="Final-year B.Tech CSE student at GNIOT (AKTU). Building scalable web apps &amp; intelligent systems. Download resume or explore GitHub @VISHAL-73645."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1d4ed8" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231d4ed8'/%3E%3Cstop offset='100%25' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%23ffffff'%3EVB%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Vishal Bihani Home">
+        <span class="brand-mark" aria-hidden="true">VB</span>
+        <span class="brand-text">Vishal Bihani</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://github.com/VISHAL-73645"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn header-social-icon"
+          aria-label="GitHub profile"
+          title="GitHub (@VISHAL-73645)"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="Vishal_Bihani_Resume.pdf"
+          download="Vishal_Bihani_Resume.pdf"
+          class="btn btn-sm btn-primary header-cta"
+          id="header-resume-btn"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#certifications" class="mobile-nav-link">Certifications</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a
+          href="Vishal_Bihani_Resume.pdf"
+          download="Vishal_Bihani_Resume.pdf"
+          class="btn btn-primary mobile-nav-cta"
+        >
+          Download Resume (PDF)
+        </a>
+        <a
+          href="https://github.com/VISHAL-73645"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary"
+        >
+          GitHub (@VISHAL-73645)
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for SDE Internships &amp; Full-Time Roles · 2027 Batch</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Vishal Bihani</span>.<br />
+            Crafting scalable web apps &amp; intelligent software.
+          </h1>
+
+          <p class="hero-subtitle">
+            Final-year <strong>B.Tech Computer Science Engineering</strong> student at
+            Greater Noida Institute of Technology (AKTU). Focused on
+            <strong>Full Stack Development</strong>, dependable REST APIs, and applied
+            Machine Learning — turning ideas into clean, user-friendly products.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="Vishal_Bihani_Resume.pdf"
+              download="Vishal_Bihani_Resume.pdf"
+              class="btn btn-primary btn-download-glow"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#projects" class="btn btn-secondary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="resume.html" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>Preview CV</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://github.com/VISHAL-73645"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://linkedin.com/in/vishalbihani01"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <button
+              type="button"
+              class="social-pill copy-trigger"
+              data-copy="cse.vishalbihani07@gmail.com"
+              data-label="Email address"
+            >
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+
+            <a href="tel:+919315028305" class="social-pill">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>+91-9315028305</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Recruiter & Developer Snapshot Card -->
+        <aside class="hero-card-wrap reveal" aria-label="Recruiter quick scan and developer snapshot">
+          <div class="snapshot-card">
+            <div class="snapshot-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Profile views">
+                <button
+                  type="button"
+                  class="code-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="panel-hr"
+                  id="tab-hr"
+                  data-tab="hr"
+                >
+                  hr-summary
+                </button>
+                <button
+                  type="button"
+                  class="code-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="panel-profile"
+                  id="tab-profile"
+                  data-tab="profile"
+                >
+                  profile.json
+                </button>
+                <button
+                  type="button"
+                  class="code-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="panel-focus"
+                  id="tab-focus"
+                  data-tab="focus"
+                >
+                  stack.ts
+                </button>
+              </div>
+            </div>
+
+            <div class="snapshot-body">
+              <!-- HR Quick Scan Tab -->
+              <div id="panel-hr" class="code-panel is-active" role="tabpanel" aria-labelledby="tab-hr">
+                <div class="hr-card-top">
+                  <div class="hr-avatar" aria-hidden="true">VB</div>
+                  <div>
+                    <div class="hr-name">Vishal Bihani</div>
+                    <div class="hr-role">Software Engineering · Full Stack</div>
+                  </div>
+                </div>
+
+                <dl class="hr-facts">
+                  <div>
+                    <dt>Education</dt>
+                    <dd>B.Tech CSE · GNIOT (AKTU), 2023–2027</dd>
+                  </div>
+                  <div>
+                    <dt>Core Stack</dt>
+                    <dd>Java · JavaScript · React.js · Node.js · MySQL</dd>
+                  </div>
+                  <div>
+                    <dt>Projects</dt>
+                    <dd>MERN Travel Planner · MediPredict (ML)</dd>
+                  </div>
+                  <div>
+                    <dt>Highlights</dt>
+                    <dd>DSA Training Grade A · IIT Kanpur · NASSCOM · TATA</dd>
+                  </div>
+                </dl>
+
+                <div class="hr-quick-links">
+                  <a href="Vishal_Bihani_Resume.pdf" download="Vishal_Bihani_Resume.pdf" class="hr-chip hr-chip-primary">
+                    Download CV
+                  </a>
+                  <a href="https://github.com/VISHAL-73645" target="_blank" rel="noopener noreferrer" class="hr-chip">
+                    @VISHAL-73645
+                  </a>
+                </div>
+              </div>
+
+              <!-- JSON Tab -->
+              <div id="panel-profile" class="code-panel" role="tabpanel" aria-labelledby="tab-profile" hidden>
+<pre><code><span class="tok-punc">{</span>
+  <span class="tok-key">"name"</span><span class="tok-punc">:</span> <span class="tok-str">"Vishal Bihani"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"degree"</span><span class="tok-punc">:</span> <span class="tok-str">"B.Tech CSE (Final Year)"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"institute"</span><span class="tok-punc">:</span> <span class="tok-str">"GNIOT (AKTU)"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"batch"</span><span class="tok-punc">:</span> <span class="tok-str">"2023 – 2027"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"github"</span><span class="tok-punc">:</span> <span class="tok-str">"VISHAL-73645"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"interests"</span><span class="tok-punc">:</span> <span class="tok-punc">[</span>
+    <span class="tok-str">"Software Engineering"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"Full Stack Development"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"Applied Machine Learning"</span>
+  <span class="tok-punc">],</span>
+  <span class="tok-key">"openToOpportunities"</span><span class="tok-punc">:</span> <span class="tok-bool">true</span>
+<span class="tok-punc">}</span></code></pre>
+              </div>
+
+              <!-- TS Tab -->
+              <div id="panel-focus" class="code-panel" role="tabpanel" aria-labelledby="tab-focus" hidden>
+<pre><code><span class="tok-kw">export const</span> <span class="tok-id">techStack</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
+  <span class="tok-key">languages</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"Java"</span><span class="tok-punc">,</span> <span class="tok-str">"JavaScript"</span><span class="tok-punc">],</span>
+  <span class="tok-key">frontend</span><span class="tok-punc">:</span>  <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"React.js"</span><span class="tok-punc">],</span>
+  <span class="tok-key">backend</span><span class="tok-punc">:</span>   <span class="tok-punc">[</span><span class="tok-str">"Node.js"</span><span class="tok-punc">,</span> <span class="tok-str">"RESTful APIs"</span><span class="tok-punc">],</span>
+  <span class="tok-key">database</span><span class="tok-punc">:</span>  <span class="tok-punc">[</span><span class="tok-str">"MySQL"</span><span class="tok-punc">],</span>
+  <span class="tok-key">coreCS</span><span class="tok-punc">:</span>    <span class="tok-punc">[</span><span class="tok-str">"DSA"</span><span class="tok-punc">,</span> <span class="tok-str">"OOP"</span><span class="tok-punc">,</span> <span class="tok-str">"DBMS"</span><span class="tok-punc">,</span> <span class="tok-str">"OS"</span><span class="tok-punc">],</span>
+  <span class="tok-key">tools</span><span class="tok-punc">:</span>     <span class="tok-punc">[</span><span class="tok-str">"Git"</span><span class="tok-punc">,</span> <span class="tok-str">"GitHub"</span><span class="tok-punc">,</span> <span class="tok-str">"VS Code"</span><span class="tok-punc">]</span>
+<span class="tok-punc">};</span></code></pre>
+              </div>
+            </div>
+
+            <div class="snapshot-footer">
+              <span class="mono-meta">Recruiter-ready · Greater Noida, IN</span>
+              <span class="mono-badge">B.Tech CSE '27</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights-strip" aria-label="Quick profile highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item reveal">
+          <span class="highlight-value">2023–2027</span>
+          <span class="highlight-label">B.Tech CSE at GNIOT (AKTU)</span>
+        </div>
+        <div class="highlight-item reveal">
+          <span class="highlight-value">Full Stack &amp; AI</span>
+          <span class="highlight-label">MERN Stack &amp; ML Projects</span>
+        </div>
+        <div class="highlight-item reveal">
+          <span class="highlight-value">6 Credentials</span>
+          <span class="highlight-label">IIT Kanpur · Coursera · TATA · NASSCOM</span>
+        </div>
+        <div class="highlight-item reveal">
+          <span class="highlight-value">Grade A</span>
+          <span class="highlight-label">30-Day DSA Training (LearnSquare)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Why Hire Me Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About &amp; Value</span>
+          <h2 class="section-title">Strong fundamentals, practical engineering mindset</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead-text">
+              I am a final-year B.Tech Computer Science student driven by a passion for
+              <strong>Software Engineering</strong> and <strong>Full Stack Development</strong>.
+            </p>
+            <p>
+              Across coursework and hands-on academic builds, I have developed practical
+              experience across programming, responsive web development, database management,
+              and algorithmic problem-solving. I enjoy owning features end-to-end — from
+              clean React interfaces to structured REST APIs and reliable data layers.
+            </p>
+            <p>
+              Beyond web engineering, I’ve broadened my foundation with machine learning,
+              cloud storage fundamentals, and generative AI through verified programs from
+              <strong>IIT Kanpur</strong>, <strong>Coursera</strong>, <strong>TATA</strong>,
+              and <strong>NASSCOM</strong>. I am ready to contribute quickly and grow inside
+              a collaborative engineering team.
+            </p>
+
+            <!-- Why Hire Me Mini-Strip -->
+            <div class="value-checklist">
+              <div class="value-item">
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span><strong>Full Stack Ready:</strong> End-to-end MERN &amp; REST API architecture</span>
+              </div>
+              <div class="value-item">
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span><strong>Core CS Depth:</strong> DSA (Grade A), OOP, DBMS &amp; Operating Systems</span>
+              </div>
+              <div class="value-item">
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                <span><strong>AI &amp; Cloud Curious:</strong> Python/Scikit-learn, AWS S3 &amp; Gen AI</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a
+                href="Vishal_Bihani_Resume.pdf"
+                download="Vishal_Bihani_Resume.pdf"
+                class="btn btn-primary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume PDF</span>
+              </a>
+              <a href="resume.html" class="btn btn-secondary btn-sm">Open Printable View</a>
+            </div>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <h3>Frontend Interfaces</h3>
+              <p>Responsive, user-friendly interfaces built with HTML, CSS, JavaScript, and React.js.</p>
+            </article>
+
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-icon pillar-icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <h3>Backend &amp; APIs</h3>
+              <p>Clean, maintainable RESTful APIs built with Node.js and Express.js for seamless data flow.</p>
+            </article>
+
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3>Databases &amp; Core CS</h3>
+              <p>Solid grounding in MySQL, Data Structures, Algorithms, OOP, DBMS, and Operating Systems.</p>
+            </article>
+
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-icon pillar-icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <h3>Applied ML</h3>
+              <p>Data preprocessing and disease classification workflows using Python and Scikit-learn.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">Technical Skills</span>
+            <h2 class="section-title">Tools &amp; technologies I work with</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter skills by category">
+            <button type="button" class="filter-chip is-active" data-skill-filter="all">All</button>
+            <button type="button" class="filter-chip" data-skill-filter="languages">Languages</button>
+            <button type="button" class="filter-chip" data-skill-filter="web">Web</button>
+            <button type="button" class="filter-chip" data-skill-filter="cs">DB &amp; Core CS</button>
+            <button type="button" class="filter-chip" data-skill-filter="tools">Tools</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card spotlight-card reveal" data-skill-cat="languages">
+            <div class="skill-card-head">
+              <h3>Programming Languages</h3>
+              <span class="skill-count">2</span>
+            </div>
+            <div class="tag-list">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal" data-skill-cat="web">
+            <div class="skill-card-head">
+              <h3>Frontend</h3>
+              <span class="skill-count">3</span>
+            </div>
+            <div class="tag-list">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">React.js</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal" data-skill-cat="web">
+            <div class="skill-card-head">
+              <h3>Backend</h3>
+              <span class="skill-count">2</span>
+            </div>
+            <div class="tag-list">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">RESTful APIs</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal" data-skill-cat="cs">
+            <div class="skill-card-head">
+              <h3>Databases</h3>
+              <span class="skill-count">1</span>
+            </div>
+            <div class="tag-list">
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal" data-skill-cat="tools">
+            <div class="skill-card-head">
+              <h3>Tools</h3>
+              <span class="skill-count">3</span>
+            </div>
+            <div class="tag-list">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal" data-skill-cat="cs">
+            <div class="skill-card-head">
+              <h3>Core CS</h3>
+              <span class="skill-count">5</span>
+            </div>
+            <div class="tag-list">
+              <span class="skill-tag">Data Structures</span>
+              <span class="skill-tag">Algorithms</span>
+              <span class="skill-tag">OOP</span>
+              <span class="skill-tag">DBMS</span>
+              <span class="skill-tag">Operating Systems</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="project-tech-note reveal">
+          <span class="note-label">Also applied in academic projects:</span>
+          <div class="tag-list tag-list-subtle">
+            <span class="mini-tag">TypeScript</span>
+            <span class="mini-tag">Redux</span>
+            <span class="mini-tag">Express.js</span>
+            <span class="mini-tag">MongoDB</span>
+            <span class="mini-tag">Mongoose</span>
+            <span class="mini-tag">Python</span>
+            <span class="mini-tag">Scikit-learn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="filter-chip is-active" data-project-filter="all">All (2)</button>
+            <button type="button" class="filter-chip" data-project-filter="fullstack">Full Stack</button>
+            <button type="button" class="filter-chip" data-project-filter="aiml">AI / ML</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card spotlight-card reveal" data-project-cat="fullstack">
+            <div class="project-preview preview-travel" aria-hidden="true">
+              <svg viewBox="0 0 480 260" class="preview-svg" role="presentation">
+                <rect width="480" height="260" fill="url(#travelGrad)" />
+                <defs>
+                  <linearGradient id="travelGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#eff6ff" />
+                    <stop offset="100%" stop-color="#dbeafe" />
+                  </linearGradient>
+                </defs>
+                <g stroke="#93c5fd" stroke-opacity="0.28" stroke-width="1">
+                  <line x1="0" y1="52" x2="480" y2="52" />
+                  <line x1="0" y1="104" x2="480" y2="104" />
+                  <line x1="0" y1="156" x2="480" y2="156" />
+                  <line x1="0" y1="208" x2="480" y2="208" />
+                  <line x1="80" y1="0" x2="80" y2="260" />
+                  <line x1="160" y1="0" x2="160" y2="260" />
+                  <line x1="240" y1="0" x2="240" y2="260" />
+                  <line x1="320" y1="0" x2="320" y2="260" />
+                  <line x1="400" y1="0" x2="400" y2="260" />
+                </g>
+                <rect x="42" y="28" width="396" height="204" rx="12" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" />
+                <rect x="42" y="28" width="396" height="28" rx="12" fill="#f8fafc" />
+                <rect x="42" y="46" width="396" height="10" fill="#f8fafc" />
+                <line x1="42" y1="56" x2="438" y2="56" stroke="#e2e8f0" stroke-width="1" />
+                <circle cx="58" cy="42" r="3.5" fill="#ef4444" fill-opacity="0.7" />
+                <circle cx="70" cy="42" r="3.5" fill="#f59e0b" fill-opacity="0.7" />
+                <circle cx="82" cy="42" r="3.5" fill="#10b981" fill-opacity="0.7" />
+                <rect x="108" y="36" width="160" height="12" rx="6" fill="#e2e8f0" />
+                <rect x="62" y="72" width="54" height="20" rx="10" fill="#1d4ed8" />
+                <text x="89" y="85" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">Day 1</text>
+                <rect x="122" y="72" width="54" height="20" rx="10" fill="#eff6ff" stroke="#bfdbfe" />
+                <text x="149" y="85" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#1e40af" text-anchor="middle">Budget</text>
+                <rect x="182" y="72" width="66" height="20" rx="10" fill="#eff6ff" stroke="#bfdbfe" />
+                <text x="215" y="85" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#1e40af" text-anchor="middle">Interests</text>
+                <line x1="76" y1="112" x2="76" y2="206" stroke="#93c5fd" stroke-width="2" stroke-dasharray="3 3" />
+                <circle cx="76" cy="118" r="5" fill="#1d4ed8" />
+                <rect x="92" y="106" width="192" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" />
+                <rect x="102" y="114" width="76" height="5" rx="2.5" fill="#1e293b" />
+                <rect x="102" y="123" width="118" height="4" rx="2" fill="#94a3b8" />
+                <circle cx="76" cy="158" r="5" fill="#3b82f6" />
+                <rect x="92" y="146" width="192" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" />
+                <rect x="102" y="154" width="94" height="5" rx="2.5" fill="#1e293b" />
+                <rect x="102" y="163" width="102" height="4" rx="2" fill="#94a3b8" />
+                <circle cx="76" cy="198" r="5" fill="#60a5fa" />
+                <rect x="92" y="186" width="192" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" />
+                <rect x="102" y="194" width="68" height="5" rx="2.5" fill="#1e293b" />
+                <rect x="102" y="203" width="132" height="4" rx="2" fill="#94a3b8" />
+                <rect x="300" y="72" width="118" height="142" rx="8" fill="#eff6ff" stroke="#bfdbfe" />
+                <path d="M322 186 Q344 148 364 156 T398 106" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="322" cy="186" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2" />
+                <circle cx="360" cy="155" r="4" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5" />
+                <circle cx="398" cy="106" r="5" fill="#0f766e" stroke="#ffffff" stroke-width="2" />
+                <rect x="314" y="196" width="52" height="8" rx="4" fill="#1e40af" fill-opacity="0.2" />
+                <rect x="372" y="196" width="32" height="8" rx="4" fill="#1d4ed8" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">MERN Full Stack</span>
+                <span class="project-number">01</span>
+              </div>
+
+              <h3 class="project-title">Personalized Travel Itinerary Generator</h3>
+
+              <p class="project-summary">
+                Full stack web application that dynamically generates tailored travel
+                itineraries based on user preferences, budget, and trip duration, with
+                real-time updates and filtering.
+              </p>
+
+              <ul class="project-bullets">
+                <li>Responsive React.js &amp; TypeScript frontend with Redux state management</li>
+                <li>Node.js &amp; Express.js REST APIs backed by MongoDB and Mongoose</li>
+                <li>Dynamic filtering and real-time itinerary updates</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="mini-tag">React.js</span>
+                <span class="mini-tag">TypeScript</span>
+                <span class="mini-tag">Redux</span>
+                <span class="mini-tag">Node.js</span>
+                <span class="mini-tag">Express.js</span>
+                <span class="mini-tag">MongoDB</span>
+              </div>
+
+              <div class="project-footer">
+                <div class="project-btn-row">
+                  <button type="button" class="btn btn-primary btn-sm project-modal-btn" data-project-id="travel">
+                    <span>Case Study</span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/VISHAL-73645?tab=repositories"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary btn-sm"
+                  >
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card spotlight-card reveal" data-project-cat="aiml">
+            <div class="project-preview preview-medipredict" aria-hidden="true">
+              <svg viewBox="0 0 480 260" class="preview-svg" role="presentation">
+                <rect width="480" height="260" fill="url(#mediGrad)" />
+                <defs>
+                  <linearGradient id="mediGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f0fdfa" />
+                    <stop offset="100%" stop-color="#ccfbf1" />
+                  </linearGradient>
+                </defs>
+                <g stroke="#5eead4" stroke-opacity="0.28" stroke-width="1">
+                  <line x1="0" y1="52" x2="480" y2="52" />
+                  <line x1="0" y1="104" x2="480" y2="104" />
+                  <line x1="0" y1="156" x2="480" y2="156" />
+                  <line x1="0" y1="208" x2="480" y2="208" />
+                  <line x1="80" y1="0" x2="80" y2="260" />
+                  <line x1="160" y1="0" x2="160" y2="260" />
+                  <line x1="240" y1="0" x2="240" y2="260" />
+                  <line x1="320" y1="0" x2="320" y2="260" />
+                  <line x1="400" y1="0" x2="400" y2="260" />
+                </g>
+                <rect x="42" y="34" width="396" height="192" rx="12" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5" />
+                <rect x="64" y="54" width="128" height="10" rx="5" fill="#0f766e" fill-opacity="0.2" />
+                <circle cx="406" cy="59" r="5" fill="#0d9488" />
+                <rect x="364" y="55" width="34" height="8" rx="4" fill="#ccfbf1" />
+                <rect x="64" y="84" width="96" height="96" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+                <text x="112" y="103" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#334155" text-anchor="middle">Health Input</text>
+                <rect x="78" y="114" width="68" height="14" rx="7" fill="#ccfbf1" />
+                <rect x="78" y="134" width="54" height="14" rx="7" fill="#e2e8f0" />
+                <rect x="78" y="154" width="62" height="14" rx="7" fill="#e2e8f0" />
+                <line x1="164" y1="132" x2="188" y2="132" stroke="#0d9488" stroke-width="2" />
+                <polygon points="186,127 195,132 186,137" fill="#0d9488" />
+                <rect x="198" y="84" width="96" height="96" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5" />
+                <text x="246" y="103" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#0f766e" text-anchor="middle">ML Classifier</text>
+                <circle cx="222" cy="128" r="5" fill="#0d9488" />
+                <circle cx="222" cy="150" r="5" fill="#14b8a6" />
+                <circle cx="246" cy="120" r="5" fill="#0f766e" />
+                <circle cx="246" cy="139" r="5" fill="#0d9488" />
+                <circle cx="246" cy="158" r="5" fill="#14b8a6" />
+                <circle cx="270" cy="139" r="6" fill="#0f766e" />
+                <g stroke="#5eead4" stroke-width="1">
+                  <line x1="227" y1="128" x2="241" y2="120" />
+                  <line x1="227" y1="128" x2="241" y2="139" />
+                  <line x1="227" y1="150" x2="241" y2="139" />
+                  <line x1="227" y1="150" x2="241" y2="158" />
+                  <line x1="251" y1="120" x2="264" y2="139" />
+                  <line x1="251" y1="139" x2="264" y2="139" />
+                  <line x1="251" y1="158" x2="264" y2="139" />
+                </g>
+                <line x1="298" y1="132" x2="322" y2="132" stroke="#0d9488" stroke-width="2" />
+                <polygon points="320,127 329,132 320,137" fill="#0d9488" />
+                <rect x="332" y="84" width="84" height="96" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+                <text x="374" y="103" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#334155" text-anchor="middle">Prediction</text>
+                <rect x="344" y="118" width="60" height="8" rx="4" fill="#e2e8f0" />
+                <rect x="344" y="118" width="46" height="8" rx="4" fill="#0d9488" />
+                <rect x="344" y="136" width="60" height="8" rx="4" fill="#e2e8f0" />
+                <rect x="344" y="136" width="28" height="8" rx="4" fill="#5eead4" />
+                <rect x="344" y="156" width="52" height="12" rx="6" fill="#0f766e" />
+                <path d="M64 202 H148 L158 190 L168 212 L178 196 L186 202 H416" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type project-type-teal">AI / Machine Learning</span>
+                <span class="project-number">02</span>
+              </div>
+
+              <h3 class="project-title">MediPredict – Disease Prediction &amp; Health Recommendation System</h3>
+
+              <p class="project-summary">
+                AI-powered healthcare system designed to predict potential diseases based
+                on user-provided health information and provide guided health recommendations.
+              </p>
+
+              <ul class="project-bullets">
+                <li>Predicts potential diseases from user-submitted health inputs</li>
+                <li>Data preprocessing &amp; ML classification built with Python</li>
+                <li>Implemented using Scikit-learn modeling pipelines</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="mini-tag">Python</span>
+                <span class="mini-tag">Scikit-learn</span>
+                <span class="mini-tag">Machine Learning</span>
+                <span class="mini-tag">Data Preprocessing</span>
+              </div>
+
+              <div class="project-footer">
+                <div class="project-btn-row">
+                  <button type="button" class="btn btn-primary btn-sm project-modal-btn" data-project-id="medipredict">
+                    <span>Case Study</span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/VISHAL-73645?tab=repositories"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary btn-sm"
+                  >
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- GitHub Profile Banner -->
+        <div class="github-banner reveal">
+          <div class="github-banner-left">
+            <div class="github-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="github-handle">
+                <strong>github.com/VISHAL-73645</strong>
+                <span class="github-live-pill" id="gh-repo-badge" hidden></span>
+              </div>
+              <p class="github-sub">
+                Explore source code, academic practice, and ongoing software engineering builds.
+              </p>
+            </div>
+          </div>
+          <a
+            href="https://github.com/VISHAL-73645"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            <span>View GitHub Profile</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic background</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-marker is-current" aria-hidden="true"></span>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2023 – 2027</span>
+                <span class="timeline-badge">Final Year</span>
+              </div>
+              <h3 class="timeline-title">Greater Noida Institute of Technology (AKTU)</h3>
+              <p class="timeline-sub">Bachelor of Technology in Computer Science Engineering</p>
+              <p class="timeline-desc">
+                Focusing on Software Engineering, Full Stack Web Development, Database
+                Management Systems, Data Structures &amp; Algorithms, OOP, and Operating Systems.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2023</span>
+              </div>
+              <h3 class="timeline-title">Vivekanand School</h3>
+              <p class="timeline-sub">Class XII (Senior Secondary)</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2021</span>
+              </div>
+              <h3 class="timeline-title">SESOMU School</h3>
+              <p class="timeline-sub">Class X (Secondary)</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Certifications &amp; Training</span>
+          <h2 class="section-title">Continuous learning &amp; credentials</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card spotlight-card reveal">
+            <div class="cert-top">
+              <span class="cert-category">DSA</span>
+              <span class="cert-highlight-badge">Grade A</span>
+            </div>
+            <h3>30-Day Data Structures &amp; Algorithms (DSA) Training</h3>
+            <p class="cert-issuer">LearnSquare, GNIOT</p>
+          </article>
+
+          <article class="cert-card spotlight-card reveal">
+            <div class="cert-top">
+              <span class="cert-category">Programming</span>
+            </div>
+            <h3>Certification of C Language</h3>
+            <p class="cert-issuer">IIT Kanpur</p>
+          </article>
+
+          <article class="cert-card spotlight-card reveal">
+            <div class="cert-top">
+              <span class="cert-category">Cloud</span>
+            </div>
+            <h3>AWS S3 Basics</h3>
+            <p class="cert-issuer">Coursera</p>
+          </article>
+
+          <article class="cert-card spotlight-card reveal">
+            <div class="cert-top">
+              <span class="cert-category">Data &amp; AI</span>
+            </div>
+            <h3>Gen AI Powered Data Analytics Job Simulation</h3>
+            <p class="cert-issuer">TATA</p>
+          </article>
+
+          <article class="cert-card spotlight-card reveal">
+            <div class="cert-top">
+              <span class="cert-category">AI Literacy</span>
+            </div>
+            <h3>Generative AI Literacy</h3>
+            <p class="cert-issuer">Powered by NASSCOM</p>
+          </article>
+
+          <article class="cert-card spotlight-card reveal">
+            <div class="cert-top">
+              <span class="cert-category">Data Science</span>
+            </div>
+            <h3>Introduction to Data Science</h3>
+            <p class="cert-issuer">Completion Certificate</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hiring CTA Banner -->
+    <section class="cta-section" aria-label="Resume and hiring call to action">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div>
+            <span class="cta-eyebrow">Hiring for 2026 / 2027?</span>
+            <h2 class="cta-title">Ready to contribute to your engineering team.</h2>
+            <p class="cta-desc">
+              Grab a copy of my ATS-friendly resume or browse my GitHub and LinkedIn to learn more.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a
+              href="Vishal_Bihani_Resume.pdf"
+              download="Vishal_Bihani_Resume.pdf"
+              class="btn btn-cta-white"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-cta-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let’s connect</h2>
+          <p class="section-lead">
+            Open to software engineering internships, graduate trainee roles, and full stack
+            developer opportunities. Reach out directly or send a quick note below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-channels reveal">
+            <div class="channel-card">
+              <div class="channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">Email</span>
+                <a href="mailto:cse.vishalbihani07@gmail.com" class="channel-value">
+                  cse.vishalbihani07@gmail.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="icon-btn copy-trigger"
+                data-copy="cse.vishalbihani07@gmail.com"
+                data-label="Email address"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">Phone</span>
+                <a href="tel:+919315028305" class="channel-value">+91-9315028305</a>
+              </div>
+              <button
+                type="button"
+                class="icon-btn copy-trigger"
+                data-copy="+91-9315028305"
+                data-label="Phone number"
+                aria-label="Copy phone number"
+                title="Copy phone"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">LinkedIn</span>
+                <a
+                  href="https://linkedin.com/in/vishalbihani01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="channel-value"
+                >
+                  linkedin.com/in/vishalbihani01
+                </a>
+              </div>
+              <a
+                href="https://linkedin.com/in/vishalbihani01"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-btn"
+                aria-label="Open LinkedIn profile in new tab"
+                title="Open LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">GitHub</span>
+                <a
+                  href="https://github.com/VISHAL-73645"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="channel-value"
+                >
+                  github.com/VISHAL-73645
+                </a>
+              </div>
+              <a
+                href="https://github.com/VISHAL-73645"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-btn"
+                aria-label="Open GitHub profile in new tab"
+                title="Open GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="sender-name">Your Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Priya Sharma"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-field">
+                <label for="sender-email">Your Email</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="priya@company.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-subject">Subject</label>
+              <input
+                type="text"
+                id="sender-subject"
+                name="subject"
+                placeholder="Internship / Software Engineering Opportunity"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Hi Vishal, I came across your portfolio and would love to discuss..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-error" id="form-error" role="alert" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span>Compose Email</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <button type="button" class="btn btn-ghost" id="copy-draft-btn">
+                Copy Message
+              </button>
+            </div>
+
+            <p class="form-hint">
+              Opens your default email client pre-addressed to <strong>cse.vishalbihani07@gmail.com</strong>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">VB</span>
+        <span>&copy; <span id="current-year">2026</span> Vishal Bihani. All rights reserved.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="Vishal_Bihani_Resume.pdf" download="Vishal_Bihani_Resume.pdf">Resume PDF</a>
+        <a href="https://github.com/VISHAL-73645" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/vishalbihani01" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#projects">Projects</a>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          Top &uarr;
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="project-type" id="modal-type"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Populated by script.js -->
+      </div>
+
+      <div class="modal-footer">
+        <a
+          href="https://github.com/VISHAL-73645?tab=repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary btn-sm"
+        >
+          Browse GitHub
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm" id="modal-contact-btn">Ask About This Project</a>
+        <button type="button" class="btn btn-ghost btn-sm" id="modal-close-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
